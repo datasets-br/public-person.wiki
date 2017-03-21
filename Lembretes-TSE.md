@@ -98,4 +98,20 @@ INSERT INTO pubperson.person (fullname,info)
           jsonb_build_object( 'bdate',bdate, 'fonte_id',fonte_id,  'year',year, 'state',state, 'cpf',cpf,  'cpfcheck',verify_cpf(cpf) )
    FROM temp2;
 -- need some minutes
+
+
+-----
+
+SELECT 
+FROM (SELECT info->>'bdate' FROM  pubperson.br_tse_person t order by id DESC) t;
+
+SELECT *, 
+     CASE WHEN aux IS NULL THEN 'X'||(info->>'bdate') ELSE concat(aux[3],'-',aux[2],'-',aux[1]) END AS bdate
+FROM (
+  SELECT *, (select a from 
+    regexp_matches( regexp_replace(info->>'bdate','^(\d\d)/(\d\d)/(\d\d)$','\1\219\3') ,  '^(\d\d)(\d\d)(\d\d\d\d)$')  t2(a) 
+  ) as aux
+  FROM pubperson.br_tse_person t order by id
+) t3
+
 ```
