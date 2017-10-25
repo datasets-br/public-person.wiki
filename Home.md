@@ -1,3 +1,7 @@
 Welcome to the public-person wiki!
 
-[[Lembretes]]
+* [[Lembretes TSE]]
+* gerar datapackages locais para https://github.com/datasets-br/sql-unifier
+* ... ou simplificação e concatenação das fontes: https://github.com/frictionlessdata/datapackage-pipelines
+* ...
+
