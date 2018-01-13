@@ -5,3 +5,8 @@ Welcome to the public-person wiki!
 * ... ou simplificação e concatenação das fontes: https://github.com/frictionlessdata/datapackage-pipelines
 * ...
 
+Other technologies:
+
+* https://www.hyperledger.org/projects/hyperledger-indy a distributed ledger, purpose-built for decentralized identity.
+
+
