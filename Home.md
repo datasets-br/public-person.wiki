@@ -9,4 +9,7 @@ Other technologies:
 
 * https://www.hyperledger.org/projects/hyperledger-indy a distributed ledger, purpose-built for decentralized identity.
 
+Complementar concepts:
+* https://en.wikipedia.org/wiki/Certificate_of_life
+
 
